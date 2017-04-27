@@ -6,8 +6,8 @@ What DEMO does:
 
 * it defines a marshallable data structure 
 * it fullfills the data structure with test data
-* it prints out the XML representing the test data
+* it prints out an XML representing test data
 * it generates an Excel file with a Filtered Table 
-* it reads the Excel file to recreate and print the data structure 
+* it reads the Excel file to recreate and print a new XML 
 
 
