@@ -9,5 +9,3 @@ What DEMO does:
 * it prints out an XML representing test data
 * it generates an Excel file containing a Filtered Table 
 * it reads the Excel file to recreate and print a new XML 
-
-
