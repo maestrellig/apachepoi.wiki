@@ -8,6 +8,6 @@ What DEMO does:
 * it fullfills the data structure with test data
 * it prints out the XML representing the test data
 * it generates an Excel file with a Filtered Table 
-* it reads the Excel file to ricreate and print the data structure 
+* it reads the Excel file to recreate and print the data structure 
 
 
